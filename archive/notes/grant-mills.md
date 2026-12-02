@@ -10,6 +10,14 @@ On the routing side, Mills recalls working on Integrated IS-IS (I-ISIS), the IP 
 
 Mills recalls working with Tony Hart and Jitu Patel on the Digital Trace Facility (DTF), which let engineers activate tracepoints on a running DECNIS and inspect the resulting events live. His 11 March 1997 reply preserves a working example. The `ripTx` records show the router sending RIP updates on three circuits, with a timestamp, a circuit identifier and the advertised route metrics in each record. [DTF output, 3028.7](decnis-3028.md#note-3028-7) · [DTF V2.5 User Guide, chapter 1](../manuals/AA-R85DA-TE-digital-trace-facility.pdf#page=7)
 
+Mills remembers spending much of his later time on DECNIS supporting code that Jitu Patel, Mike Shand, Jed Ellerby and Tony Hart had written.
+
+### Classmates and colleagues
+
+Mills recalls that Colin Bradbury (`MARVIN::BRADBURY`) and Stevie Gray were in his computer science class at college. Bradbury and Mills were fellow interns at Digital in 1992 and worked on DECNIS and related products. Gray was a fellow graduate engineer and a good friend. Steve Welch (`MARVIN::WELCH`) supervised Mills, Gray and Bradbury when they were graduate engineers. Mills also remembers Welch as a friend.
+
+Two exchanges preserve Bradbury’s and Welch’s own words. On 10 February 1997, Bradbury explained the Windows Configurator’s platform support and why Integrated IS-IS used DECnet routing on the DECNIS. On 11 April, in the same Secure Connections discussion where Mills had posted a worked rule, Welch explained how a large rule set could affect processor load. The conference index also names Welch as moderator. [Bradbury’s author index](https://decnotes.datacellar.net/showuser.php?user=212556) · [Bradbury’s reply, 3536.1](decnis-3536.md#note-3536-1) · [Welch’s reply, 3595.3](decnis-3595.md#note-3595-3) · [DECNIS conference index](decnis-conference.html)
+
 ## Posting record
 
 Dates and subjects follow the NOTES index. A dash indicates a blank reply subject. Linked note numbers open the locally archived discussion.

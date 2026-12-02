@@ -2,9 +2,13 @@
 
 Grant Mills worked on Digital Equipment Corporation’s DEC Network Integration Server (DECNIS) as a graduate engineer from 1994 to 1998. During an earlier internship at Digital in 1992, he used the engineering clusters `FORTY2` and `VOGON` under the username `MILLS`. His later DECNIS replies appear under `MARVIN::MILLS`, `HOOPY::MILLS` and `KRIKIT::MILLS`. He started this archive to bring the product manuals, the Windows Configurator and the engineering team’s surviving NOTES discussions back together.
 
-Mills recalls working on the Secure Connections code, writing both the user interface and the backend for Secure Connections in the clearVISN Windows Configurator, and co-authoring the VMS Network Control Language (NCL) code for the feature. His routing work included Integrated IS-IS (I-ISIS), the IP GateD code for OSPF and RIP, and some BGP support. [Mills’s engineering recollections and NOTES record](archive/notes/grant-mills.md)
+Mills, Colin Bradbury and Stevie Gray were in the same computer science class at college. Mills and Bradbury interned together at Digital and both worked on DECNIS and related products. As graduate engineers, all three were supervised by Steve Welch. Mills remembers both Gray and Welch as friends. [Classmates and colleagues](archive/notes/grant-mills.md#classmates-and-colleagues)
+
+Mills recalls working on the Secure Connections code, writing both the user interface and the backend for Secure Connections in the clearVISN Windows Configurator, and co-authoring the VMS Network Control Language (NCL) code for the feature. His routing work included Integrated IS-IS (I-ISIS), the IP GateD code for OSPF and RIP, and some BGP support. Much of his later DECNIS work involved supporting code written by Jitu Patel, Mike Shand, Jed Ellerby and Tony Hart. [Mills’s engineering recollections and NOTES record](archive/notes/grant-mills.md)
 
 Mills also recalls working with Tony Hart and Jitu Patel on the Digital Trace Facility (DTF). It let engineers turn on tracing in a running DECNIS and watch packets pass through its protocol layers. In March 1997, Mills posted DTF output showing the RIP metrics a router advertised on three circuits. [Mills’s trace, reply 3028.7](archive/notes/decnis-3028.md#note-3028-7) · [DTF User Guide, §1.2](archive/manuals/AA-R85DA-TE-digital-trace-facility.pdf#page=7)
+
+The repository also houses a separate collection on Digital Equipment Corporation, including employee publications and material about working life at Digital. [Browse the Digital history archive](archive/digital-history/README.md)
 
 ## Start with Secure Connections
 
