@@ -1,0 +1,2 @@
+# Keep archived bytes identical to the SHA-256 manifest on every checkout.
+archive/** -text
