@@ -1,0 +1,19 @@
+# Operating system metadata
+.DS_Store
+.DSStore
+._*
+Thumbs.db
+desktop.ini
+
+# Local editor settings and working copies
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Incomplete downloads and temporary extraction work
+*.part
+*.crdownload
+*.download
+/tmp/
