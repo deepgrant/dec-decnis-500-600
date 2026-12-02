@@ -6,7 +6,9 @@ Grant Mills confirmed that he posted to `NOTED::DECNIS` as `MARVIN::MILLS` (32 e
 
 Mills recalls working on the DECNIS Secure Connections code. He wrote the feature’s user interface and backend in the clearVISN Configurator for Windows and co-authored its Network Control Language (NCL) code on VMS. Two field-support replies show how he explained the feature to colleagues. In February 1997 he described filtering DECnet Phase IV connections by task name or object number. In April he gave a worked IP rule and explained how the Configurator’s rules file reached the router. [February reply, 3548.2](decnis-3548.md#note-3548-2) · [April reply, 3595.1](decnis-3595.md#note-3595-1)
 
-On the routing side, Mills recalls working on Integrated IS-IS (I-ISIS), the IP GateD code for OSPF and RIP, and some BGP support. One surviving reply describes how to propagate routes learned through IS-IS on a Frame Relay circuit into RIP on Ethernet. Another includes his packet trace from a test of RIP metrics with parallel routers. [IS-IS and RIP, 3562.1](decnis-3562.md#note-3562-1) · [RIP trace, 3028.7](decnis-3028.md#note-3028-7) · [V4.1 Software Product Description, IP routing](../publications/SPD-36.05.11-decnis-software-v4.1.pdf#page=1)
+On the routing side, Mills recalls working on Integrated IS-IS (I-ISIS), the IP GateD code for OSPF and RIP, and some BGP support. In reply 3562.1 he explained how to propagate routes learned through IS-IS on a Frame Relay circuit into RIP on Ethernet, then check which metrics the router advertised. [IS-IS and RIP, 3562.1](decnis-3562.md#note-3562-1) · [V4.1 Software Product Description, IP routing](../publications/SPD-36.05.11-decnis-software-v4.1.pdf#page=1)
+
+Mills recalls working with Tony Hart and Jitu Patel on the Digital Trace Facility (DTF), which let engineers activate tracepoints on a running DECNIS and inspect the resulting events live. His 11 March 1997 reply preserves a working example. The `ripTx` records show the router sending RIP updates on three circuits, with a timestamp, a circuit identifier and the advertised route metrics in each record. [DTF output, 3028.7](decnis-3028.md#note-3028-7) · [DTF V2.5 User Guide, chapter 1](../manuals/AA-R85DA-TE-digital-trace-facility.pdf#page=7)
 
 ## Posting record
 
@@ -50,8 +52,15 @@ Dates and subjects follow the NOTES index. A dash indicates a blank reply subjec
 | 1997-04-10 | `MARVIN::MILLS` | [3595.1](decnis-3595.md#note-3595-1) | Help with IP packet filtering approach | Wait for the V1.1 release of the DECNIS Configurator. | Full text |
 | 1997-05-20 | `MARVIN::MILLS` | [3643.1](decnis-3643.md#note-3643-1) | cVISN DECnis loading problem | A buffer shortage for NIS500s | Full text |
 
+## Internship engineering clusters
+
+Mills confirmed that he used `FORTY2::MILLS` and `VOGON::MILLS` on Digital’s engineering clusters during his 1992 internship. DECnotes preserves one header for each address in other conferences. Both message bodies are missing from the index.
+
+| Posting address | Date in DECnotes | Conference and entry |
+| --- | --- | --- |
+| [VOGON::MILLS](https://decnotes.datacellar.net/showuser.php?user=163529) | 15 November 1991 | `ATPS::WINDSURF` reply 918.5, “A Dry Visit” |
+| [FORTY2::MILLS](https://decnotes.datacellar.net/showuser.php?user=197616) | 25 November 1992 | `GALVIA::VAXNOTES_BUGS` topic 1541.0, an access violation when including a text file in a reply |
+
 ## Other DECnet systems
 
 Mills remembers using several systems, many named after *The Hitchhiker’s Guide to the Galaxy*. Four names he recalls are `WIKKIT`, `HOWZAT`, `RODEN` and `RDGENG`. Exact DECnotes author searches for `::MILLS` on each of those nodes returned zero entries. The archive does record seven contributions from `MARVIN::MILLS` to the conference hosted at `RDGENG::READING`. The results describe what the surviving index captured. [WIKKIT lookup](https://decnotes.datacellar.net/?search=WIKKIT%3A%3AMILLS) · [HOWZAT lookup](https://decnotes.datacellar.net/?search=HOWZAT%3A%3AMILLS) · [RODEN lookup](https://decnotes.datacellar.net/?search=RODEN%3A%3AMILLS) · [RDGENG lookup](https://decnotes.datacellar.net/?search=RDGENG%3A%3AMILLS) · [READING conference entries](https://decnotes.datacellar.net/showuser.php?user=59207#conf1228)
-
-The directory also contains `FORTY2::MILLS` and `VOGON::MILLS`. Each has one indexed posting outside DECNIS, in 1992 and 1991 respectively. The node names are the only link established here. [FORTY2 author record](https://decnotes.datacellar.net/showuser.php?user=197616) · [VOGON author record](https://decnotes.datacellar.net/showuser.php?user=163529)

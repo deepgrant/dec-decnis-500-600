@@ -1,8 +1,10 @@
 # DECNIS 500/600 archive
 
-Grant Mills worked on Digital Equipment Corporation’s DEC Network Integration Server (DECNIS) as a graduate engineer from 1994 to 1998. He started this archive to bring the product manuals, the Windows Configurator and the engineering team’s surviving NOTES discussions back together. His DECNIS replies appear under `MARVIN::MILLS`, `HOOPY::MILLS` and `KRIKIT::MILLS`.
+Grant Mills worked on Digital Equipment Corporation’s DEC Network Integration Server (DECNIS) as a graduate engineer from 1994 to 1998. During an earlier internship at Digital in 1992, he used the engineering clusters `FORTY2` and `VOGON` under the username `MILLS`. His later DECNIS replies appear under `MARVIN::MILLS`, `HOOPY::MILLS` and `KRIKIT::MILLS`. He started this archive to bring the product manuals, the Windows Configurator and the engineering team’s surviving NOTES discussions back together.
 
 Mills recalls working on the Secure Connections code, writing both the user interface and the backend for Secure Connections in the clearVISN Windows Configurator, and co-authoring the VMS Network Control Language (NCL) code for the feature. His routing work included Integrated IS-IS (I-ISIS), the IP GateD code for OSPF and RIP, and some BGP support. [Mills’s engineering recollections and NOTES record](archive/notes/grant-mills.md)
+
+Mills also recalls working with Tony Hart and Jitu Patel on the Digital Trace Facility (DTF). It let engineers turn on tracing in a running DECNIS and watch packets pass through its protocol layers. In March 1997, Mills posted DTF output showing the RIP metrics a router advertised on three circuits. [Mills’s trace, reply 3028.7](archive/notes/decnis-3028.md#note-3028-7) · [DTF User Guide, §1.2](archive/manuals/AA-R85DA-TE-digital-trace-facility.pdf#page=7)
 
 ## Start with Secure Connections
 
@@ -29,6 +31,7 @@ Each title opens a local PDF. DEC order numbers identify editions and can also b
 | Local document | Edition or order number | Where to look | Source copy |
 | --- | --- | --- | --- |
 | [clearVISN DECNIS Configurator User Guide](archive/manuals/AA-R2M6C-TE-clearvisn-decnis-configurator.pdf) | AA-R2M6C-TE · April 1998 | Configurator V3.0 for DECNIS V4.1. Chapter 4 covers policy, tests and loading. | [Compaq mirror](https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/archives/networks/winconf.pdf) |
+| [DTF (DIGITAL Trace Facility) User Guide](archive/manuals/AA-R85DA-TE-digital-trace-facility.pdf) | AA-R85DA-TE · DTF V2.5, August 1997 | Chapter 1 explains live and recorded traces, tracepoints and events. | [Compaq mirror](https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/archives/networks/dtf-ug.pdf) |
 | [Introduction and Glossary](archive/manuals/AA-PNKLH-TE-introduction-v4.0.pdf) | AA-PNKLH-TE · V4.0, October 1996 | §2.10.3, printed p. 2–22 (PDF p. 40), describes domains and the firewall. | [Compaq mirror](https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/archives/networks/pnklh-te.pdf) |
 | [Introduction and Glossary](archive/manuals/AA-PNKLJ-TE-introduction-v4.1.pdf) | AA-PNKLJ-TE · V4.1, September 1997 | The same section moves to printed p. 2–23 (PDF p. 41). | [Compaq mirror](https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/archives/networks/intro.pdf) |
 | [Management](archive/manuals/AA-PNKMH-TE-management-v4.0.pdf) | AA-PNKMH-TE · V4.0, October 1996 | §6.7.3, printed p. 6–5 (PDF p. 161), describes setting up Secure Connections. | [Compaq mirror](https://ftp.zx.net.nz/pub/archive/ftp.compaq.com/pub/archives/networks/pnkmh-te.pdf) |
