@@ -14,6 +14,8 @@ Mills remembers spending much of his later time on DECNIS supporting code that J
 
 ### Classmates and colleagues
 
+Mills remembers Neil Abbey as the intern at Digital in 1991, the year before his own internship. Abbey’s DECnet username is still unknown.
+
 Mills recalls that Colin Bradbury (`MARVIN::BRADBURY`) and Stevie Gray were in his computer science class at college. Bradbury and Mills were fellow interns at Digital in 1992 and worked on DECNIS and related products. Gray was a fellow graduate engineer and a good friend. Steve Welch (`MARVIN::WELCH`) supervised Mills, Gray and Bradbury when they were graduate engineers. Mills also remembers Welch as a friend.
 
 Two exchanges preserve Bradbury’s and Welch’s own words. On 10 February 1997, Bradbury explained the Windows Configurator’s platform support and why Integrated IS-IS used DECnet routing on the DECNIS. On 11 April, in the same Secure Connections discussion where Mills had posted a worked rule, Welch explained how a large rule set could affect processor load. The conference index also names Welch as moderator. [Bradbury’s author index](https://decnotes.datacellar.net/showuser.php?user=212556) · [Bradbury’s reply, 3536.1](decnis-3536.md#note-3536-1) · [Welch’s reply, 3595.3](decnis-3595.md#note-3595-3) · [DECNIS conference index](decnis-conference.html)
