@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#213e59" />
+    <title>DEC Notes archive</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="brand" href="/"
+          ><span class="book-mark" aria-hidden="true"><i></i><i></i><i></i></span>DEC Notes</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="/" id="search-link">Search</a
+          ><a href="/collections" id="collections-link">Collections</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <section id="search-view" hidden>
+        <h1 id="search-title">Search both archives</h1>
+        <form id="search-form" method="get" action="/">
+          <div class="search-line">
+            <span class="lens" aria-hidden="true"></span>
+            <label for="q" class="sr">Name, DECnet address or note text</label>
+            <input
+              type="search"
+              name="q"
+              id="q"
+              maxlength="240"
+              autocomplete="off"
+              placeholder="Name, DECnet address or note text"
+            />
+            <button class="primary" type="submit">Search</button>
+          </div>
+          <div class="tools">
+            <details id="filter-panel">
+              <summary>Search filters</summary>
+              <div class="filters">
+                <label
+                  >Archive<select name="archive" id="archive">
+                    <option value="all">Both archives</option>
+                    <option value="easynet">EasyNet</option>
+                    <option value="decuserve">DECUServe</option>
+                  </select></label
+                >
+                <label
+                  >Search in<select name="field" id="field">
+                    <option value="all">All fields</option>
+                    <option value="person">Author or personal name</option>
+                    <option value="subject">Subject</option>
+                    <option value="body">Message text</option>
+                  </select></label
+                >
+                <label class="advanced"
+                  >Conference<input
+                    id="conf"
+                    name="conf"
+                    list="conf-list"
+                    placeholder="Any conference"
+                    autocomplete="off"
+                /></label>
+                <label class="advanced">From<input type="date" id="from" name="from" /></label>
+                <label class="advanced">Through<input type="date" id="to" name="to" /></label>
+                <label class="advanced check"
+                  ><input type="checkbox" name="text" id="text" value="1" />Has message text</label
+                >
+              </div>
+            </details>
+            <datalist id="conf-list"></datalist>
+          </div>
+        </form>
+        <div id="examples" class="examples">
+          <span>Try</span><a href="/?q=%3A%3AMILLS">::MILLS</a
+          ><a href="/?q=%22Secure+Connections%22">"Secure Connections"</a
+          ><a href="/?q=EISNER%3A%3ANAGY">EISNER::NAGY</a>
+        </div>
+        <div id="results"></div>
+        <section id="home-collections">
+          <h2>Archive collections</h2>
+          <div id="collection-list"></div>
+        </section>
+      </section>
+      <section id="collection-view" hidden>
+        <h1>Collections</h1>
+        <div id="collections-intro"></div>
+        <label class="browse-label" for="browse">Find a conference</label>
+        <input type="search" id="browse" placeholder="Conference name" class="browse-input" />
+        <div id="directory"></div>
+      </section>
+      <section id="thread-view" hidden></section>
+      <p id="status" role="status" aria-live="polite"></p>
+      <noscript>Enable JavaScript to search the local indexes and read threads.</noscript>
+    </main>
+  </body>
+</html>

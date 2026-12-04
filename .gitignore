@@ -17,3 +17,7 @@ desktop.ini
 *.crdownload
 *.download
 /tmp/
+
+# Local archive downloads, generated search indexes and Python caches
+/portal/data/
+/portal/__pycache__/

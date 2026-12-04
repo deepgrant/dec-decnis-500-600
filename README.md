@@ -10,6 +10,8 @@ Mills also recalls working with Tony Hart and Jitu Patel on the Digital Trace Fa
 
 The repository also houses a separate collection on Digital Equipment Corporation, including employee publications and material about working life at Digital. [Browse the Digital history archive](archive/digital-history/README.md)
 
+Search EasyNet and DECUServe together by name, DECnet address, subject, or surviving message text. The local portal opens each result in its original thread. [Run the DEC Notes archive portal](portal/README.md) · [Find DEC Notes archives and downloads](portal/archives.md) · [Browse all 2,072 indexed conferences](portal/conferences.md)
+
 ## Start with Secure Connections
 
 For the operator’s view, start with Chapter 4 of the *clearVISN DECNIS Configurator User Guide*, printed pages 4-1 through 4-12 (PDF pages 29–40). It opens with a network split into Red and Blue divisions and asks a practical question. How do you let one division reach the other during office hours, or let mail pass only between two named systems? [Read Chapter 4](archive/manuals/AA-R2M6C-TE-clearvisn-decnis-configurator.pdf#page=29)
